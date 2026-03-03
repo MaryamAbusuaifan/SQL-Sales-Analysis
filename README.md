@@ -105,6 +105,7 @@ The visualization shows stable revenue trends with occasional peaks and dips.
 ## ▶ How to Run the Project
 
 1️⃣ Clone the repository:
+```bash
 git clone https://github.com/MaryamAbusuaifan/SQL-Sales-Analysis.git
 cd SQL-Sales-Analysis
 
@@ -116,14 +117,12 @@ python analysis.py
 
 ---
 
-## 📁 Project Structure
 SQL-Sales-Analysis/
 │
 ├── analysis.py
 ├── Chinook.db
 ├── monthly_revenue_trend.png
 └── README.md
-
 ---
 
 ## 🎯 Skills Demonstrated
