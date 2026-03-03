@@ -125,12 +125,16 @@ python analysis.py
 
 ---
 
+## 📁 Project Structure
+
+```bash
 SQL-Sales-Analysis/
 │
 ├── analysis.py
 ├── Chinook.db
 ├── monthly_revenue_trend.png
 └── README.md
+```
 ---
 
 ## 🎯 Skills Demonstrated
